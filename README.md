@@ -1,74 +1,8 @@
 
+<div align="center">
 
-  
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090014,50:4B0082,100:9D4EDD&text=II-Sadraa-II&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=9B5DE5&strokeWidth=1" width="100%" />
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=B57AFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub.;Learning.+Building.+Experimenting.;Turning+ideas+into+code." />
 
-  
-
-
-  
-
-
-✦ ABOUT ME
-Hey, I'm Sadra.
-
-💻 Technology enthusiast
-🎮 Gamer who enjoys story-driven games
-⚡ Interested in computers and software
-🚀 Always exploring and learning
-
-✦ MY WORLD
-
-  
-  
-  
-
-
-  
-
-
-  🖥️ My PC Setup
-
-GPU: NVIDIA RTX 4060
-CPU: Intel Core i5-14400F
-RAM: 32 GB DDR4
-Storage: 1 TB
-
-
-✦ TECHNOLOGY UNIVERSE
-
-  
-
-
-  Learning, experimenting and discovering new tools.
-
-✦ GITHUB TROPHY WALL
-
-  
-
-✦ GITHUB ANALYTICS
-
-  
-  
-
-
-  
-
-✦ CONTRIBUTION ACTIVITY
-
-  
-
-✦ EXPLORE MY PROJECTS
-
-  
-    
-  
-
-
-
-  
-
-
-  THANKS FOR VISITING
-  II-Sadraa-II • 2026
-
+</div>
