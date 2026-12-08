@@ -1,4 +1,3 @@
- 
 
 
 
@@ -6,79 +5,57 @@
 
 
 
-👋 About Me
-Hey! I'm Sadra, also known as II-Sadraa-II.
-I'm a technology enthusiast who enjoys exploring computers, software, hardware, gaming, and everything related to the digital world.
-I like experimenting with different tools, discovering new technologies, solving technical problems, and learning how things work behind the scenes.
-I'm currently exploring programming and looking to improve my skills one project at a time.
-A little more about me
 
-💻 Interested in computers, hardware and software.
-🎮 Passionate about gaming, especially story-driven games.
-⚙️ Love exploring software, tools and new technologies.
-🧠 Always curious about how things work.
-🚀 Interested in building useful and creative projects.
-📚 Constantly learning and improving.
+01 — THE PERSON
+┌──[ II-Sadraa-II@github ]──────────────────┐
+│                                           │
+│  NAME       : Sadra                       │
+│  ALIAS      : II-Sadraa-II                │
+│  ROLE       : Tech Enthusiast             │
+│  INTERESTS  : Technology, Gaming, Code    │
+│  MINDSET    : Curious & Creative          │
+│  STATUS     : Always Exploring            │
+│                                           │
+└───────────────────────────────────────────┘
 
+I'm passionate about technology, computers, gaming and discovering how things work.
+I enjoy experimenting with software, exploring hardware, finding interesting tools and turning curiosity into new skills.
 
-🎯 My Interests
-
-
-
-💻 Technology
-
-PC building
-Computer hardware
-Operating systems
-Software experimentation
-Programming
-
-
-
-🎮 Gaming
-
-PlayStation 5
-PC gaming
-Story-driven games
-Game technology
-Gaming communities
+02 — WHAT I'M INTO
 
 
 
 
 
-⚡ Exploration
+**TECHNOLOGY**
 
-New applications
-Open-source projects
-GitHub repositories
-Learning new skills
+PC Hardware · Software · Computers
 
 
 
 
+**GAMING**
 
-🛠️ Technologies & Tools
-Things I'm interested in exploring and working with:
-
-
+PlayStation · PC · Story Games
 
 
-My technology interests are constantly evolving as I learn and experiment.
 
 
-📚 Currently Learning
-I'm working towards becoming more comfortable with programming and development.
+**DEVELOPMENT**
 
-Understanding programming fundamentals.
-Learning how Git and GitHub work.
-Exploring web development.
-Understanding how software works.
-Improving problem-solving skills.
+Programming · GitHub · Projects
 
-My philosophy: You don't have to know everything to start building something.
 
-📊 GitHub Statistics
+
+
+03 — MY TOOLKIT
+
+
+
+Technologies I'm interested in exploring and learning.
+
+
+04 — GITHUB PERFORMANCE
 
 
 
@@ -86,30 +63,26 @@ My philosophy: You don't have to know everything to start building something.
 
 
 
-🐍 Contribution Activity
+
+05 — CONTRIBUTION ACTIVITY
 
 
 
 
-🌟 Featured Projects
-A place for my best projects, experiments and creations.
-
-
-
-
-💬 My Mindset
-
-"Stay curious. Keep learning. Never stop building."
-I believe every project is an opportunity to learn something new.
+06 — EXPLORE MY WORK
 
 
 
 
 
-🔗 Find Me
 
 
 
-Thanks for visiting my profile!
 
+
+
+
+END OF TRANSMISSION
+II-Sadraa-II · 2026
+Thanks for stopping by.
 
