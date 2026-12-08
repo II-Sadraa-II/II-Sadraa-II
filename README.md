@@ -1,7 +1,4 @@
-[github_profile_readme (1).md](https://github.com/user-attachments/files/36068648/github_profile_readme.1.md)
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064E3B,100:059669&height=200&section=header&text=SADRA&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=FROM%20NOWHERE%20%7C%20SYSTEMS%20%26%20CYBER%20OPS&descAlignY=60&descSize=16" width="100%" />
-</div>
+
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=00FF66&center=true&vCenter=true&width=720&lines=root%40nowhere%3A~%23+ssh+-i+shadow.key+sadra%40ghost-node;Origin%3A+Nowhere+%7C+Stateless+Underground+Terminal+%E2%9A%A1;Full-Stack+Architect+%7C+Low-Level+Dev+%7C+NetSec;Writing+code+that+survives+blackouts+%26+firewalls+%F0%9F%92%80;Status%3A+Compiling+chaos+into+clean+binaries..." alt="Typing SVG" />
